@@ -1,0 +1,18 @@
+[
+  {
+    "case_id": "CASE_001",
+    "category": "电子产品规格",
+    "document_filename": "huawei_mate60.txt",
+    "question": "Mate60 Pro的电池容量是多少？",
+    "expected_keywords": ["5000mAh", "典型值"],
+    "description": "测试数值类参数的精准检索"
+  },
+  {
+    "case_id": "CASE_002",
+    "category": "核心配置",
+    "document_filename": "huawei_mate60.txt",
+    "question": "这款手机用的是什么芯片？",
+    "expected_keywords": ["麒麟9000S", "9000S"],
+    "description": "测试专有名词的混合检索能力"
+  }
+]
